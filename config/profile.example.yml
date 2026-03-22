@@ -1,0 +1,73 @@
+# Personal Profile
+# Copy this to profile.yml and fill in your details.
+# This file is gitignored — your data stays local.
+# The agent reads this at session start for form-filling and personalization.
+
+# Contact Information
+name:
+  legal: ""          # Full legal name for applications
+  preferred: ""      # Nickname for preferred/display name fields
+
+phone: ""
+email: ""
+linkedin: ""         # Full URL: https://linkedin.com/in/your-profile
+website: ""          # Portfolio, blog, GitHub, etc.
+location:
+  city: ""
+  state: ""
+
+# Work Authorization
+work_auth:
+  authorized_us: true       # true/false
+  requires_sponsorship: false
+  notes: ""
+
+# Availability
+start_date: "2 weeks from offer"
+willing_to_relocate: false
+relocation_notes: ""
+
+# Education
+education:
+  degree: ""                 # e.g., "B.S. Computer Science"
+  school: ""
+  graduation_year: ""
+  gpa: ""                    # Optional
+  honors: []                 # Optional: ["Dean's List", "Honors Program"]
+
+# Demographics (all optional — skip if possible)
+demographics:
+  gender: ""
+  ethnicity: ""
+  veteran_status: ""
+  disability: ""
+
+# Background Summary
+# List your key experiences so the agent knows what to work with.
+# These are used for fit assessments and "why I'm a fit" reasoning.
+background:
+  - role: ""
+    company: ""
+    dates: ""
+    highlights:
+      - ""
+
+  - role: ""
+    company: ""
+    dates: ""
+    highlights:
+      - ""
+
+# Resume variants — describe your tailoring angles
+resume_variants:
+  - name: "Technical"
+    description: "Lead with engineering work"
+  - name: "Business"
+    description: "Lead with finance/ops work"
+
+# Job Focus
+job_focus:
+  priority_roles: []       # e.g., ["AI Engineer", "Staff Engineer"]
+  location_preference: ""  # e.g., "Remote strongly preferred"
+  compensation_target: ""  # e.g., "$150K+ base"
+  company_types: []        # e.g., ["AI startups", "Big tech AI teams"]

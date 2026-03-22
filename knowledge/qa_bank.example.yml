@@ -1,0 +1,146 @@
+# Question & Answer Bank
+# Copy this to qa_bank.yml and fill in your details.
+# Built from user interactions - the agent consults this before asking you.
+# Format: category -> question pattern -> answer details
+# Last updated: YYYY-MM-DD
+
+work_authorization:
+  "Are you authorized to work in the US?":
+    answer: ""  # Yes/No
+    date_learned: "YYYY-MM-DD"
+    source: "initial_setup"
+
+  "Will you now or in the future require sponsorship?":
+    answer: ""  # Yes/No
+    date_learned: "YYYY-MM-DD"
+    source: "initial_setup"
+
+availability:
+  "When can you start?":
+    answer: ""  # e.g., "2 weeks from offer acceptance"
+    flexible: true
+    notes: ""
+    date_learned: "YYYY-MM-DD"
+    source: "initial_setup"
+
+  "Are you willing to relocate?":
+    answer: ""
+    date_learned: "YYYY-MM-DD"
+    source: "initial_setup"
+
+compensation:
+  "What are your salary expectations?":
+    strategy: "prefer_to_discuss"
+    if_forced:
+      answer: ""  # e.g., "$X - $Y depending on total compensation"
+    deflection: "I'm focused on finding the right fit and am open to discussing compensation that reflects the role's scope and impact"
+    notes: "Try to deflect; if forced, give range"
+    date_learned: "YYYY-MM-DD"
+    source: "initial_setup"
+
+  "What is your current salary?":
+    answer: "I prefer to focus on the value I can bring to this role rather than my current compensation"
+    notes: "Many states prohibit this question"
+    date_learned: "YYYY-MM-DD"
+    source: "initial_setup"
+
+personal:
+  "Tell me about yourself":
+    template: |
+      [Write a 3-4 sentence summary of your background that you'd
+      use as a verbal elevator pitch. The agent will customize this
+      per role type.]
+    customize_for: "role_type"
+    date_learned: "YYYY-MM-DD"
+    source: "initial_setup"
+
+  "Why are you looking for a new role?":
+    answer: |
+      [Your honest, professional answer]
+    date_learned: "YYYY-MM-DD"
+    source: "initial_setup"
+
+  "Why do you want to work here?":
+    strategy: "customize_per_company"
+    template_elements:
+      - "Specific company mission/product that resonates"
+      - "How my background connects to their work"
+      - "What excites me about the specific role"
+    notes: "Always customize - never use generic answer"
+    date_learned: "YYYY-MM-DD"
+    source: "initial_setup"
+
+demographics:
+  # These are OPTIONAL - skip if possible, only fill if required
+  gender:
+    answer: ""
+    skip_if_optional: true
+
+  ethnicity:
+    answer: ""
+    skip_if_optional: true
+
+  veteran_status:
+    answer: ""
+    skip_if_optional: true
+
+  disability:
+    answer: ""
+    skip_if_optional: true
+
+education:
+  "Highest level of education":
+    answer: ""
+    date_learned: "YYYY-MM-DD"
+
+  "Degree":
+    answer: ""
+    date_learned: "YYYY-MM-DD"
+
+  "University/School":
+    answer: ""
+    date_learned: "YYYY-MM-DD"
+
+  "Graduation year":
+    answer: ""
+    date_learned: "YYYY-MM-DD"
+
+contact:
+  "Name":
+    legal_name: ""
+    preferred_name: ""
+    date_learned: "YYYY-MM-DD"
+
+  "Phone number":
+    answer: ""
+    date_learned: "YYYY-MM-DD"
+
+  "Email":
+    answer: ""
+    date_learned: "YYYY-MM-DD"
+
+  "LinkedIn URL":
+    answer: ""
+    date_learned: "YYYY-MM-DD"
+
+  "Address/City":
+    answer: ""
+    date_learned: "YYYY-MM-DD"
+
+  "Website/Portfolio":
+    answer: ""
+    date_learned: "YYYY-MM-DD"
+
+references:
+  policy: "Available upon request"
+  provide_upfront: false
+  notes: "Never provide reference contact info without asking user first"
+  date_learned: "YYYY-MM-DD"
+
+# Custom questions - add role-specific questions as encountered
+custom_questions:
+  # Format:
+  # "question text":
+  #   answer: "..."
+  #   context: "What role/company this was for"
+  #   date_learned: "YYYY-MM-DD"

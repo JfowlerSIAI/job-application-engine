@@ -1,0 +1,129 @@
+# Job Preferences Configuration
+# Copy this to job_preferences.yml and fill in your details.
+# This file defines what jobs to search for and how to evaluate fit.
+# Last updated: YYYY-MM-DD
+
+search_profiles:
+
+  primary_role:
+    name: "Your Primary Role Type"
+    priority: 1
+    active: true
+
+    titles:
+      - "Title 1"
+      - "Title 2"
+      - "Title 3"
+
+    keywords:
+      must_have_any:
+        - "keyword1"
+        - "keyword2"
+      nice_to_have:
+        - "bonus_keyword1"
+        - "bonus_keyword2"
+      avoid:
+        - "dealbreaker_keyword1"
+
+    why_im_a_fit:
+      - "Key accomplishment or skill that matches"
+      - "Another relevant qualification"
+
+  secondary_role:
+    name: "Your Secondary Role Type"
+    priority: 2
+    active: true
+
+    titles:
+      - "Title 1"
+      - "Title 2"
+
+    keywords:
+      must_have_any:
+        - "keyword1"
+      nice_to_have:
+        - "bonus_keyword1"
+      avoid:
+        - "dealbreaker_keyword1"
+
+    why_im_a_fit:
+      - "Key accomplishment or skill that matches"
+
+  exploratory:
+    name: "Interesting Opportunities"
+    priority: 3
+    active: false  # Enable manually when browsing
+    notes: "Catch-all for roles that don't fit above but are compelling"
+
+# Company preferences
+companies:
+  highly_preferred:
+    - "Dream Company 1"
+    - "Dream Company 2"
+
+  preferred_types:
+    - "Industry/stage you prefer"
+
+  open_to:
+    - "Types you'd consider"
+
+  avoid:
+    - "Industries or types you won't consider"
+
+# Location and remote preferences
+location:
+  remote_preference: "strongly_preferred"  # strongly_preferred | preferred | flexible | onsite_ok
+
+  acceptable_locations:
+    - "Remote (US)"
+    - "Your City, Your State"
+
+  would_consider_for_exceptional_comp:
+    - "San Francisco"
+    - "New York"
+
+  preferred_timezones:
+    - "US/Pacific"
+    - "US/Eastern"
+
+  relocation_threshold: "Describe what it would take"
+
+# Compensation
+compensation:
+  minimum_base: 0
+  target_base: 0
+  open_to_discussion: true
+  equity_important: true
+  notes: "Any flexibility notes"
+
+# Dealbreakers - auto-reject if present
+dealbreakers:
+  - "Hard dealbreaker 1"
+  - "Hard dealbreaker 2"
+
+# Platforms to search
+platforms:
+  - name: LinkedIn
+    url: https://linkedin.com/jobs
+    frequency: daily
+    notes: "Primary source"
+
+  - name: Wellfound (AngelList)
+    url: https://wellfound.com
+    frequency: twice_weekly
+    notes: "Good for startups"
+
+  - name: Y Combinator Jobs
+    url: https://workatastartup.com
+    frequency: weekly
+
+  - name: Hacker News Who's Hiring
+    url: https://news.ycombinator.com
+    frequency: monthly
+    notes: "First of each month"
+
+# Preferences history - log changes here
+preferences_history:
+  - date: "YYYY-MM-DD"
+    changes: "Initial configuration"
+    reasoning: "Why these preferences"

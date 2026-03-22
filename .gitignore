@@ -1,0 +1,37 @@
+# Personal data — never commit
+config/job_preferences.yml
+config/profile.yml
+knowledge/qa_bank.yml
+resumes/master_resume.md
+resumes/master_resume.pdf
+resumes/master_resume.docx
+
+# Application materials
+applications/active/
+applications/submitted/
+applications/closed/
+
+# Job search results (any format)
+jobs/discovered/*
+!jobs/discovered/.gitkeep
+jobs/rejected/*
+!jobs/rejected/.gitkeep
+
+# Tracking data
+tracking/applications_master.csv
+tracking/daily_logs/
+
+# Personal scratchpad content (accumulates during use)
+knowledge/scratchpads/corrections_log.md
+knowledge/scratchpads/application_patterns.local.md
+
+# OS and editor
+.DS_Store
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+
+# Claude Code local settings
+.claude/settings.local.json
